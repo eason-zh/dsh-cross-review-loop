@@ -1,0 +1,51 @@
+{
+  "name": "dsh-cross-review-loop",
+  "version": "0.1.0",
+  "description": "Let Codex or Cursor plan and review while DSH implements, looping until approval; after approval the external reviewer commits and pushes through a verified handoff.",
+  "license": "MIT",
+  "homepage": "https://github.com/eason-zh/dsh-cross-review-loop#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eason-zh/dsh-cross-review-loop.git"
+  },
+  "bugs": {
+    "url": "https://github.com/eason-zh/dsh-cross-review-loop/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "codex",
+    "cursor",
+    "code-review"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./core": "./src/service.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "src",
+    "cordis.patch.yml",
+    "locale",
+    "docs",
+    "test",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.3"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

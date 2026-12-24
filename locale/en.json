@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Codex / Cursor review loop",
+    "description": "Lets Codex or Cursor plan the work and review DSH's implementation. DSH implements, the reviewer returns required changes, and the two repeat until the reviewer approves the current workspace. After approval, and only when the user explicitly asks to publish, the reviewer commits and pushes through cross_review_publish; the plugin verifies the remote. DSH is told not to commit or push, and while a run is active common direct git push commands from DSH shell tools are blocked (not a security sandbox). Ask in chat to use Codex or Cursor for a reviewed plan, review, or push. Requires a clean Git repository with at least one commit, a configured remote for publishing, the built-in Agents Anywhere bridge with the chosen agent enabled, and that agent trusting the workspace. Each plan, review, or publish starts an external agent session and may use that agent's quota."
+  }
+}
